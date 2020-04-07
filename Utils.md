@@ -8,7 +8,7 @@ An alternative to `var_dump()` that dumps messages and variables to the browser'
 
 #### Usage
 You can use any of the inbuilt console functions (log, error, table, dir, warn, count, ...)
-```
+```php
 Flight::console()->log('Hello World!');
 Flight::console()->error('This is an error!!!');
 Flight::console()->table([['name' => 'Tom'], ['name' => 'Bob'], ['name' => 'John']]);
