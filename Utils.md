@@ -1,4 +1,3 @@
-## About
 This instrument contains various utility functions that could come in handy in your project.
 The utility class is already initiated by cockpit, so no need to call anything before you can use the functions.
 
