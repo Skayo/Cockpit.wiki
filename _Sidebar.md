@@ -1,3 +1,6 @@
+* **[Installation](Installation)**
+* **[Configuration](Configuration)**
+* **[Usage](Usage)**
 * **[Instruments](Instruments)**
   * **[View](View)**
   * **[DB](DB)**
